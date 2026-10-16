@@ -1,0 +1,21 @@
+{
+  "name": "cop5818-greenwallet-coffee",
+  "version": "1.0.0",
+  "private": true,
+  "description": "COP5818 GreenWallet course-stack demo using HTML, CSS, JavaScript, Express, and SQLite",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "seed:reset": "node scripts/seed.js --reset",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "better-sqlite3": "^12.2.0",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "supertest": "^7.1.4"
+  }
+}
