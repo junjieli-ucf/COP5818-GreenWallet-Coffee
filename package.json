@@ -1,21 +1,20 @@
 {
-  "name": "cop5818-greenwallet-coffee",
+  "name": "greenwallet-orlando",
   "version": "1.0.0",
   "private": true,
-  "description": "COP5818 GreenWallet course-stack demo using HTML, CSS, JavaScript, Express, and SQLite",
+  "description": "COP 5818 final project: a Green Credits ledger using HTML, CSS, JavaScript, Express, and SQLite",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
     "dev": "node --watch server.js",
-    "seed:reset": "node scripts/seed.js --reset",
+    "db:reset": "node scripts/reset-db.js",
     "test": "node --test"
   },
-  "engines": { "node": ">=20" },
-  "dependencies": {
-    "better-sqlite3": "^12.2.0",
-    "express": "^5.1.0"
+  "engines": {
+    "node": ">=22"
   },
-  "devDependencies": {
-    "supertest": "^7.1.4"
+  "dependencies": {
+    "better-sqlite3": "^13.0.3",
+    "express": "^5.3.0"
   }
 }
