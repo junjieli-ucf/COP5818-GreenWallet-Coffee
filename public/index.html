@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="GreenWallet Orlando: a course project that records fictional Green Credits.">
+  <title>GreenWallet Orlando</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23173f31'/%3E%3Cpath d='M24 7C14.5 7.3 9 10.4 9 16.6c0 4 2.9 6.7 6.7 6.7C22.200 23.300 24.400 16.300 24 7Z' fill='%23e4cc86'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="demo-bar"><span class="demo-dot" aria-hidden="true"></span>
+    COP 5818 course project · Fictional data only · Green Credits have no cash value</div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#/wallet" aria-label="GreenWallet Orlando home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="22" height="22"><path d="M25.7 5.2C15 5.5 8.4 9.1 8.4 16.2c0 4.6 3.3 7.7 7.7 7.7 7.4 0 10-8 9.6-18.7Z" fill="currentColor"/><path d="M6 27c3.2-7.1 7.2-11.2 14.8-15.3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </span>
+        <span>green<span class="brand-accent">wallet</span><small>ORLANDO</small></span>
+      </a>
+      <nav class="top-nav" aria-label="Views">
+        <a href="#/wallet" data-view="wallet">Resident Wallet</a>
+        <a href="#/admin" data-view="admin">Program Admin</a>
+      </nav>
+      <div class="resident-picker">
+        <label for="resident-select">Viewing as</label>
+        <select id="resident-select"></select>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <!-- Success and error messages for every action appear here. -->
+    <div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
+    <div id="view"><p class="loading">Loading GreenWallet…</p></div>
+  </main>
+
+  <footer class="site-footer">
+    <span class="footer-brand">greenwallet</span>
+    <span>All residents, addresses, partners, and credits are fictional. No City of Orlando or OUC system is connected.</span>
+  </footer>
+</body>
+</html>
